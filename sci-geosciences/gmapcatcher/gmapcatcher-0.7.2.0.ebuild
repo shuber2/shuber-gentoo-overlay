@@ -20,7 +20,8 @@ DEPEND="dev-lang/python:2.6
 	x11-libs/gtk+
 	dev-python/pygtk
 	dev-python/pygobject
-	dev-python/pycairo"
+	dev-python/pycairo
+	dev-python/imaging"
 RDEPEND="${DEPEND}"
 
 
