@@ -6,7 +6,7 @@ EAPI="2"
 inherit eutils toolchain-funcs qt4-r2
 
 DESCRIPTION="A drawing editor which creates figures for inclusion in LaTeX documents and makes PDF presentations."
-HOMEPAGE="http://tclab.kaist.ac.kr/ipe/"
+HOMEPAGE="http://ipe7.sourceforge.net/"
 SRC_URI="mirror://sourceforge/ipe7/ipe/${P}-src.tar.gz"
 
 LICENSE="GPL-3"
