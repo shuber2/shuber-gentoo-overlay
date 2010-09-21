@@ -12,6 +12,7 @@ SRC_URI="mirror://sourceforge/ipe7/ipe/${P}-src.tar.gz"
 LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
+RESTRICT="mirror"
 IUSE="seamonkey"
 
 DEPEND=">=x11-libs/qt-core-4.5:4
