@@ -1,0 +1,10 @@
+--- ipe/Makefile	2010-11-14 21:17:55.977000084 +0100
++++ ipe/Makefile	2010-11-14 21:18:18.010999882 +0100
+@@ -65,6 +65,7 @@
+ 	$(INSTALL_FILES) ../../styles/colors.isy $(INSTALL_ROOT)$(IPESTYLES)
+ 	$(INSTALL_FILES) ../../styles/presentation.isy \
+ 			 $(INSTALL_ROOT)$(IPESTYLES)
++	$(INSTALL_FILES) ../../styles/beamer.isy $(INSTALL_ROOT)$(IPESTYLES)
+ 	$(INSTALL_FILES) icons/*.png $(INSTALL_ROOT)$(IPEICONDIR)
+ 
+ # --------------------------------------------------------------------
