@@ -49,6 +49,7 @@ search_urw_fonts() {
 
 src_prepare() {
 	epatch "${FILESDIR}"/${PN}-beamer-install.patch
+	epatch "${FILESDIR}"/${PN}-outputprecision.patch
 }
 
 pkg_setup() {
