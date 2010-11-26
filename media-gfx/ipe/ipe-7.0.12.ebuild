@@ -13,7 +13,8 @@ LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 RESTRICT="mirror"
-IUSE="seamonkey"
+# highprec: applies patch in order to write coordinates with higher precision
+IUSE="seamonkey highprec"
 
 DEPEND="
 	app-text/texlive-core
@@ -48,8 +49,10 @@ search_urw_fonts() {
 }
 
 src_prepare() {
-	epatch "${FILESDIR}"/${PN}-beamer-install.patch
-	epatch "${FILESDIR}"/${PN}-outputprecision.patch
+	if use highprec; then
+		einfo "Adding patch for higher output precision"
+		epatch "${FILESDIR}"/${PN}-outputprecision.patch
+	fi
 }
 
 pkg_setup() {
