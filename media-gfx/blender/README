@@ -2,6 +2,9 @@ The origin of blender-2.54_beta.ebuild is the 2.5 svn ebuild version form
 bugs.gentoo.org [1] from 2010-10-02. I modified the ebuild in order to work
 with the 2.54-beta source tarball from the blender website.
 
-[1]  http://bugs.gentoo.org/show_bug.cgi?id=276338
+For blender-2.55_beta.ebuild I have merged and modified the ebuild version from
+2010-11-14.
 
+
+[1]  http://bugs.gentoo.org/show_bug.cgi?id=276338
 
