@@ -6,7 +6,7 @@ EAPI=3
 
 DESCRIPTION="Converts pdf files to Ipe xml files"
 HOMEPAGE="http://ipe7.sourceforge.net/"
-SRC_URI="http://sourceforge.net/projects/ipe7/files/tools/${P}.tar.gz/download
+SRC_URI="http://sourceforge.net/projects/ipe7/files/zzz_archived_files/${P}.tar.gz/download
 		-> ${P}.tar.gz"
 
 LICENSE="GPL-3"
