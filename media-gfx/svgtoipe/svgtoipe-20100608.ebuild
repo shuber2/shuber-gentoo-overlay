@@ -15,7 +15,7 @@ KEYWORDS="~amd64 ~x86"
 RESTRICT="mirror"
 IUSE=""
 
-DEPEND="dev-lang/python:2.6[xml]
+DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )
 		dev-python/imaging"
 RDEPEND="${DEPEND}"
 
