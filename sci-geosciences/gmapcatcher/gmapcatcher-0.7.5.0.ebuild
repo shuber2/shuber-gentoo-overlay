@@ -16,7 +16,7 @@ KEYWORDS="~x86 ~amd64"
 RESTRICT="mirror"
 IUSE=""
 
-DEPEND="dev-lang/python:2.6
+DEPEND="|| ( dev-lang/python:2.6 dev-lang/python:2.7 )
 	x11-libs/gtk+
 	dev-python/pygtk
 	dev-python/pygobject
