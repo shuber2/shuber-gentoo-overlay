@@ -6,14 +6,17 @@ EAPI=3
 
 DESCRIPTION="Converts pdf files to Ipe xml files"
 HOMEPAGE="http://ipe7.sourceforge.net/"
-SRC_URI="http://sourceforge.net/projects/ipe7/files/zzz_archived_files/${P}.tar.gz/download
+PEXT="${P}-src"
+SRC_URI="http://sourceforge.net/projects/ipe7/files%2Ftools%2F${PEXT}.tar.gz/download
 		-> ${P}.tar.gz"
+
 
 LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 RESTRICT="mirror"
 IUSE=""
+S="${WORKDIR}/${PEXT}"
 
 DEPEND="app-text/poppler
 	>=media-gfx/ipe-7.0.0"
@@ -24,10 +27,10 @@ src_compile() {
 }
 
 src_install() {
-	base=$WORKDIR/${P}
 	exeinto /usr/bin/
-	doexe $base/pdftoipe
-	doman $base/pdftoipe.1
+	doexe $S/pdftoipe
+	doman $S/pdftoipe.1
+	dodoc $S/readme.txt
 }
 
 
