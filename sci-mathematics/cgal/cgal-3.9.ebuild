@@ -43,6 +43,7 @@ src_prepare() {
 }
 
 src_configure() {
+	LDFLAGS=""
 	local mycmakeargs
 	if use gmp; then
 		mycmakeargs+=( $(cmake-utils_use_with cxx GMPXX) )
