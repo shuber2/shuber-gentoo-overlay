@@ -27,7 +27,7 @@ RDEPEND="dev-libs/boost
 	x11-libs/libX11
 	virtual/opengl
 	gmp? ( dev-libs/gmp
-		cxx? ( dev-libs/gmp[-nocxx] ) )
+		cxx? ( dev-libs/gmp[cxx] ) )
 	lapack? ( virtual/lapack )
 	qt4? ( x11-libs/qt-gui:4
 		x11-libs/qt-opengl:4 )"
