@@ -17,8 +17,8 @@ RDEPEND="app-text/texlive-core
 	dev-lang/lua
 	media-libs/freetype:2
 	x11-libs/cairo
-	x11-libs/qt-core:4
-	x11-libs/qt-gui:4"
+	dev-qt/qtcore:4
+	dev-qt/qtgui:4"
 DEPEND="${RDEPEND}
 	virtual/pkgconfig"
 
