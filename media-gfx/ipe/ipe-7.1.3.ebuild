@@ -41,13 +41,6 @@ search_urw_fonts() {
 	return 1
 }
 
-src_prepare() {
-	if use highprec; then
-		einfo "Adding patch for higher output precision"
-		epatch "${FILESDIR}"/${PN}-outputprecision.patch
-	fi
-}
-
 pkg_setup() {
 	if search_urw_fonts; then
 		einfo "URW fonts found in ${URWFONTDIR}"
@@ -65,6 +58,10 @@ src_prepare() {
 		config.mak || die
 	sed -i -e 's/install -s/install/' common.mak || die
 
+	if use highprec; then
+		einfo "Adding patch for higher output precision"
+		epatch "${FILESDIR}"/${PN}-outputprecision.patch
+	fi
 }
 
 src_compile() {

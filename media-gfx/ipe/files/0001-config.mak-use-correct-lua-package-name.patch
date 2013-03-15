@@ -1,0 +1,22 @@
+From 85012b8f0b3b15668b377ebdd682ece39b0b9e6a Mon Sep 17 00:00:00 2001
+From: Stefan Huber <shuber@sthu.org>
+Date: Fri, 15 Mar 2013 17:18:32 +0100
+Subject: [PATCH 1/2] config.mak: use correct lua package name
+
+---
+diff --git a/src/config.mak b/src/config.mak
+index 5f94cc8..49c54de 100644
+--- a/src/config.mak
++++ b/src/config.mak
+@@ -41,7 +41,7 @@ ifndef MACOS
+ #
+ # The name of the Lua package (it could be "lua", "lua52", or "lua5.2")
+ #
+-LUA_PACKAGE   ?= lua5.2
++LUA_PACKAGE   ?= lua
+ #
+ ZLIB_CFLAGS   ?=
+ ZLIB_LIBS     ?= -lz
+-- 
+1.8.1.5
+

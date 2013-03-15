@@ -1,0 +1,22 @@
+From 9ef64ec2238e127861ce8ad8dcb2a6436c1cfd4f Mon Sep 17 00:00:00 2001
+From: Stefan Huber <shuber@sthu.org>
+Date: Fri, 15 Mar 2013 17:19:49 +0100
+Subject: [PATCH 2/2] config.mak: Add -ldl flag
+
+---
+diff --git a/src/config.mak b/src/config.mak
+index 49c54de..d4e7a99 100644
+--- a/src/config.mak
++++ b/src/config.mak
+@@ -44,7 +44,7 @@ ifndef MACOS
+ LUA_PACKAGE   ?= lua
+ #
+ ZLIB_CFLAGS   ?=
+-ZLIB_LIBS     ?= -lz
++ZLIB_LIBS     ?= -lz -ldl
+ FREETYPE_CFLAGS ?= $(shell pkg-config --cflags freetype2)
+ FREETYPE_LIBS ?= $(shell pkg-config --libs freetype2)
+ CAIRO_CFLAGS  ?= $(shell pkg-config --cflags cairo)
+-- 
+1.8.1.5
+
