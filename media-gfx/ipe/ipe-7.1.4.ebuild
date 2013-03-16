@@ -53,8 +53,6 @@ src_prepare() {
 		einfo "Adding patch for higher output precision"
 		epatch "${FILESDIR}"/${PN}-outputprecision.patch
 	fi
-	epatch "${FILESDIR}"/0001-config.mak-use-correct-lua-package-name.patch
-	epatch "${FILESDIR}"/0002-config.mak-Add-ldl-flag.patch
 }
 
 pkg_setup() {
@@ -70,7 +68,8 @@ src_compile() {
 	emake \
 		CXX=$(tc-getCXX) \
 		IPEPREFIX="${EPREFIX}/usr" \
-		IPEDOCDIR="${EPREFIX}/usr/share/doc/${PF}/html"
+		IPEDOCDIR="${EPREFIX}/usr/share/doc/${PF}/html" \
+		LUA_PACKAGE=lua
 }
 
 src_install() {
