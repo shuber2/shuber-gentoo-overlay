@@ -16,7 +16,7 @@ RESTRICT="mirror"
 IUSE=""
 
 DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )
-		dev-python/imaging"
+		virtual/python-imaging"
 RDEPEND="${DEPEND}"
 
 

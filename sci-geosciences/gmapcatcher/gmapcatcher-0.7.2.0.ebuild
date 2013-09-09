@@ -21,7 +21,7 @@ DEPEND="dev-lang/python:2.6
 	dev-python/pygtk
 	dev-python/pygobject
 	dev-python/pycairo
-	dev-python/imaging"
+	virtual/python-imaging"
 RDEPEND="${DEPEND}"
 
 
