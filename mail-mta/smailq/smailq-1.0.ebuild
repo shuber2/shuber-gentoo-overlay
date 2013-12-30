@@ -1,0 +1,44 @@
+# Distributed under the terms of the GNU General Public License v2
+# $Header: $
+
+EAPI=5
+
+DESCRIPTION="A simple mail queue"
+HOMEPAGE="http://www.sthu.org/code/smailq.html"
+SRC_URI="http://git.sthu.org/?p=smailq.git;a=snapshot;h=v1.0;sf=tgz -> smailq-1.0.tar.gz"
+
+LICENSE="LGPL-3"
+SLOT="0"
+KEYWORDS="~x86 ~amd64"
+RESTRICT="mirror"
+IUSE=""
+
+DEPEND="
+	>=dev-lang/python-3.2
+	app-text/docbook2X
+	!net-mail/mailwrapper
+	!mail-mta/courier
+	!mail-mta/esmtp
+	!mail-mta/exim
+	!mail-mta/mini-qmail
+	!mail-mta/msmtp[mta]
+	!mail-mta/nbsmtp
+	!mail-mta/netqmail
+	!mail-mta/nullmailer
+	!mail-mta/postfix
+	!mail-mta/qmail-ldap
+	!mail-mta/sendmail
+	!mail-mta/opensmtpd
+	!<mail-mta/ssmtp-2.64-r2
+	!>=mail-mta/ssmtp-2.64-r2[mta]
+	"
+RDEPEND="${DEPEND}"
+S="${WORKDIR}/${PN}-v1.0-6b48c59"
+
+
+src_install() {
+	dosbin sendmail
+	dobin mailq smailq
+	doman smailq.1
+	dodoc smailq.conf
+}
