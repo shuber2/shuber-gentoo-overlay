@@ -29,4 +29,4 @@ RDEPEND="|| (	mail-mta/nullmailer
 				mail-mta/sendmail
 				mail-mta/opensmtpd
 				mail-mta/citadel[-postfix]
-				mail-mta/smailq )"
+				mail-mta/smailq[mta] )"

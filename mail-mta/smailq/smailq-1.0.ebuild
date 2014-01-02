@@ -11,7 +11,7 @@ LICENSE="LGPL-3"
 SLOT="0"
 KEYWORDS="~x86 ~amd64"
 RESTRICT="mirror"
-IUSE=""
+IUSE="+mta"
 
 DEPEND="
 	>=dev-lang/python-3.2
@@ -37,8 +37,11 @@ S="${WORKDIR}/${PN}-v1.0-6b48c59"
 
 
 src_install() {
-	dosbin sendmail
-	dobin mailq smailq
+	if quse mta; then
+		dosbin sendmail
+		dobin mailq
+	fi
+	dobin smailq
 	doman smailq.1
 	dodoc smailq.conf
 }
