@@ -21,9 +21,11 @@ RDEPEND="${DEPEND}"
 
 
 src_install() {
-	base=$WORKDIR/${P}
+	cd $WORKDIR/${P}
+	mv svgtoipe.py svgtoipe
+
 	exeinto /usr/bin/
-	doexe $base/svgtoipe
+	doexe svgtoipe
 }
 
 
