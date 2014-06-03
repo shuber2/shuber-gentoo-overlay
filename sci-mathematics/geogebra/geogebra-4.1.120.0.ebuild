@@ -6,7 +6,7 @@ EAPI=4
 
 inherit eutils
 
-DESCRIPTION=""
+DESCRIPTION="GeoGebra is an interactive geometry, algebra, statistics and calculus application"
 HOMEPAGE="http://www.geogebra.org/cms/en"
 SRC_URI="https://geogebra.googlecode.com/files/GeoGebra-Unixlike-Installer-${PV}.tar.gz"
 

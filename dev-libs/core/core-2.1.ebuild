@@ -12,7 +12,7 @@ LICENSE="QPL"
 SLOT="0"
 KEYWORDS="~x86 ~amd64"
 RESTRICT="mirror"
-IUSE="debug shared extensions doc"
+IUSE="debug doc extensions shared"
 
 DEPEND="
 	dev-libs/gmp
