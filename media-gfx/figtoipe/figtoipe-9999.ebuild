@@ -15,7 +15,7 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE=""
 
-DEPEND=">=media-gfx/ipe-7.0.0"
+DEPEND="sys-libs/zlib"
 RDEPEND="${DEPEND}"
 
 BASEDIR="${WORKDIR}/${P}/figtoipe"
