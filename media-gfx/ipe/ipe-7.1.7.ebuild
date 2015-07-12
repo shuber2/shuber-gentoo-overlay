@@ -5,8 +5,8 @@ EAPI=4
 inherit eutils toolchain-funcs qt4-r2
 
 DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
-HOMEPAGE="http://ipe7.sourceforge.net/"
-SRC_URI="mirror://sourceforge/ipe7/${PN}/7.1.0/${P}-src.tar.gz"
+HOMEPAGE="http://ipe.otfried.org"
+SRC_URI="https://raw.githubusercontent.com/otfried/ipe/master/releases/7.1/${P}-src.tar.gz"
 RESTRICT="mirror"
 
 LICENSE="GPL-3"
