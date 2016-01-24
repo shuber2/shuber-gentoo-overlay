@@ -2,11 +2,15 @@
 # $Header: $
 
 EAPI=4
-inherit eutils toolchain-funcs qt4-r2
+inherit eutils toolchain-funcs
 
 DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
-HOMEPAGE="http://ipe7.sourceforge.net/"
-SRC_URI="mirror://sourceforge/ipe7/${PN}/7.1.0/${P}-src.tar.gz"
+HOMEPAGE="http://ipe.otfried.org"
+SRC_URI="https://dl.bintray.com/otfried/generic/ipe/${PV%.*}/${P}-src.tar.gz"
+
+echo $SRC_URI
+
+RESTRICT="mirror"
 
 LICENSE="GPL-3"
 SLOT="0"
@@ -14,11 +18,11 @@ KEYWORDS="~amd64 ~x86"
 IUSE="highprec"
 
 RDEPEND="app-text/texlive-core
-	dev-lang/lua
+	>=dev-lang/lua-5.2
 	media-libs/freetype:2
 	x11-libs/cairo
-	dev-qt/qtcore:4
-	dev-qt/qtgui:4"
+	dev-qt/qtcore:5
+	dev-qt/qtwidgets:5"
 DEPEND="${RDEPEND}
 	virtual/pkgconfig"
 
@@ -41,19 +45,10 @@ search_urw_fonts() {
 	return 1
 }
 
-pkg_setup() {
-	if search_urw_fonts; then
-		einfo "URW fonts found in ${URWFONTDIR}"
-	else
-		ewarn "Could not find directory containing URW fonts"
-		ewarn "Ipe will not function properly without them."
-	fi
-}
-
 src_prepare() {
 	sed -i \
 		-e 's/fpic/fPIC/' \
-		-e 's/moc-qt4/moc/' \
+		-e 's_moc_/usr/lib64/qt5/bin/moc_' \
 		-e "s:\$(IPEPREFIX)/lib:\$(IPEPREFIX)/$(get_libdir):g" \
 		config.mak || die
 	sed -i -e 's/install -s/install/' common.mak || die
@@ -64,11 +59,21 @@ src_prepare() {
 	fi
 }
 
+pkg_setup() {
+	if search_urw_fonts; then
+		einfo "URW fonts found in ${URWFONTDIR}"
+	else
+		ewarn "Could not find directory containing URW fonts"
+		ewarn "Ipe will not function properly without them."
+	fi
+}
+
 src_compile() {
 	emake \
 		CXX=$(tc-getCXX) \
 		IPEPREFIX="${EPREFIX}/usr" \
-		IPEDOCDIR="${EPREFIX}/usr/share/doc/${PF}/html"
+		IPEDOCDIR="${EPREFIX}/usr/share/doc/${PF}/html" \
+		LUA_PACKAGE=lua
 }
 
 src_install() {
