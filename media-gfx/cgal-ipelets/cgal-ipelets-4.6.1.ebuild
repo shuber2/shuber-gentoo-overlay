@@ -7,13 +7,12 @@ CMAKE_BUILD_TYPE=Release
 
 inherit base multilib cmake-utils
 
-CGAL_P=CGAL-${PV}
-PID=31639
-DPID=31647
+MY_P=CGAL-${PV}
+PID=34900
 
 DESCRIPTION="Ipe addons shipped with the CGAL library"
 HOMEPAGE="http://www.cgal.org/ https://gforge.inria.fr/projects/cgal/"
-SRC_URI="http://gforge.inria.fr/frs/download.php/${PID}/${CGAL_P}.tar.xz"
+SRC_URI="http://gforge.inria.fr/frs/download.php/${PID}/${MY_P}.tar.xz"
 
 LICENSE="LGPL-3 GPL-3 Boost-1.0"
 SLOT="0"
@@ -22,9 +21,13 @@ IUSE=""
 
 DEPEND="
 	media-gfx/ipe
-	sci-mathematics/cgal
+	=sci-mathematics/cgal-4.6*
 	"
 RDEPEND="${DEPEND}"
 
+S="${WORKDIR}/${MY_P}/demo/CGAL_ipelets"
 
-S="${WORKDIR}/${CGAL_P}/demo/CGAL_ipelets"
+src_prepare() {
+	cmake-utils_src_prepare
+	epatch ${FILESDIR}/c++11.patch
+}
