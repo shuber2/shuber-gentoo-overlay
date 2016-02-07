@@ -8,8 +8,6 @@ DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
 HOMEPAGE="http://ipe.otfried.org"
 SRC_URI="https://dl.bintray.com/otfried/generic/ipe/${PV%.*}/${P}-src.tar.gz"
 
-echo $SRC_URI
-
 RESTRICT="mirror"
 
 LICENSE="GPL-3"
