@@ -15,8 +15,7 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE=""
 
-DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )
-		virtual/python-imaging"
+DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )"
 RDEPEND="${DEPEND}"
 
 BASEDIR="${WORKDIR}/${P}/ipe5toxml"
