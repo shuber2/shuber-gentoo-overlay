@@ -1,4 +1,4 @@
-EAPI=3
+EAPI=5
 
 UNPACKDIR="LEDA-${PV}-free-fedora-core-8-64-g++-4.1.2"
 DESCRIPTION="Library of efficient data types and algorithms."
