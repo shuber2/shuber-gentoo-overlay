@@ -18,7 +18,7 @@ IUSE=""
 DEPEND=""
 RDEPEND="${DEPEND}"
 
-BASEDIR="${WORKDIR}/${P}/ipe5toxml"
+BASEDIR="${WORKDIR}/${P}/${PN}"
 
 src_compile() {
 	cd ${BASEDIR}
@@ -29,6 +29,7 @@ src_install() {
 	cd ${BASEDIR}
 	exeinto /usr/bin/
 	doexe ipe5toxml
+	doman ipe5toxml.1
 }
 
 
