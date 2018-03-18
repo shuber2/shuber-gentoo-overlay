@@ -19,7 +19,7 @@ IUSE=""
 DEPEND="app-text/poppler"
 RDEPEND="${DEPEND}"
 
-BASEDIR="${WORKDIR}/${P}/pdftoipe"
+BASEDIR="${WORKDIR}/${P}/${PN}"
 
 src_compile() {
 	cd ${BASEDIR}
@@ -31,7 +31,6 @@ src_install() {
 	exeinto /usr/bin/
 	doexe pdftoipe
 	doman pdftoipe.1
-	dodoc readme.txt
 }
 
 
