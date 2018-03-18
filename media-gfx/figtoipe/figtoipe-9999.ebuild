@@ -18,7 +18,7 @@ IUSE=""
 DEPEND="sys-libs/zlib"
 RDEPEND="${DEPEND}"
 
-BASEDIR="${WORKDIR}/${P}/figtoipe"
+BASEDIR="${WORKDIR}/${P}/${PN}"
 
 src_compile() {
 	cd ${BASEDIR}
