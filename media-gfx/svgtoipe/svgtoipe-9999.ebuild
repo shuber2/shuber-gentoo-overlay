@@ -18,13 +18,14 @@ IUSE=""
 DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )"
 RDEPEND="${DEPEND}"
 
-BASEDIR="${WORKDIR}/${P}/ipe5toxml"
+BASEDIR="${WORKDIR}/${P}/${PN}"
 
 src_install() {
 	cd ${BASEDIR}
-	mv svgtoipe.py svgtoipe
+	mv ${PN}.py ${PN}
 	exeinto /usr/bin/
-	doexe svgtoipe
+	doexe ${PN}
+	doman ${PN}.1
 }
 
 
