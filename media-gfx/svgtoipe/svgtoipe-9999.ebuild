@@ -1,9 +1,10 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=2
+EAPI=6
 
-inherit git-2
+PYTHON_COMPAT=( python2_7 )
+inherit git-r3 python-single-r1
 
 DESCRIPTION="Converts SVG files to Ipe xml files"
 HOMEPAGE="https://github.com/otfried/ipe-tools/tree/master/figtoipe"
@@ -22,6 +23,8 @@ BASEDIR="${WORKDIR}/${P}/${PN}"
 
 src_install() {
 	cd ${BASEDIR}
+	python_fix_shebang .
+
 	mv ${PN}.py ${PN}
 	exeinto /usr/bin/
 	doexe ${PN}
