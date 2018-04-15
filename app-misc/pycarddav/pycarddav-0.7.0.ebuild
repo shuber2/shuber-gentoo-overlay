@@ -5,7 +5,6 @@
 EAPI="5"
 
 PYTHON_COMPAT=( python{2_6,2_7} )
-PYTHON_USE_WITH="sqlite"
 
 inherit distutils-r1
 
@@ -31,6 +30,11 @@ DEPEND="dev-python/lxml
 RDEPEND="${DEPEND}"
 
 EXAMPLES=( pycard.conf.sample )
+
+
+src_prepare() {
+	epatch ${FILESDIR}/utf8-decode.patch
+}
 
 pkg_postinst() {
 	ewarn "Copy and edit the supplied pycard.conf.sample file"
