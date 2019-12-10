@@ -3,7 +3,7 @@
 
 EAPI=6
 
-PYTHON_COMPAT=( python2_7 )
+PYTHON_COMPAT=( python3_6 )
 inherit git-r3 python-single-r1
 
 DESCRIPTION="Converts SVG files to Ipe xml files"
@@ -16,7 +16,7 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE=""
 
-DEPEND="|| ( dev-lang/python:2.6[xml] dev-lang/python:2.7[xml] )"
+DEPEND="|| ( dev-lang/python:3.6[xml] )"
 RDEPEND="${DEPEND}"
 
 BASEDIR="${WORKDIR}/${P}/${PN}"
