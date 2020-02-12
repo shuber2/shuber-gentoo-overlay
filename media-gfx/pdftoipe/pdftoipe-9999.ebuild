@@ -2,9 +2,9 @@
 # $Header: $
 
 
-EAPI=0
+EAPI=7
 
-inherit git-2
+inherit git-r3
 
 DESCRIPTION="Converts PDF files to Ipe xml files"
 HOMEPAGE="https://github.com/otfried/ipe-tools/tree/master/figtoipe"

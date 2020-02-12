@@ -1,9 +1,9 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=0
+EAPI=7
 
-inherit git-2
+inherit git-r3
 
 DESCRIPTION="Converts FIG files (xfig) to XML files (Ipe)"
 HOMEPAGE="https://github.com/otfried/ipe-tools/tree/master/figtoipe"
