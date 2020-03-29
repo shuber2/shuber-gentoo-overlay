@@ -15,7 +15,7 @@ case ${PV} in
 	inherit vcs-snapshot
 	KEYWORDS="~amd64 ~x86"
 	SNAPSHOT_COMMIT=""
-	SRC_URI="https://github.com/umlaeute/v4l2loopback/archive/${PV}.tar.gz -> ${P}.tar.gz"
+	SRC_URI="https://github.com/umlaeute/v4l2loopback/archive/v${PV}.tar.gz -> ${P}.tar.gz"
 	;;
 esac
 
