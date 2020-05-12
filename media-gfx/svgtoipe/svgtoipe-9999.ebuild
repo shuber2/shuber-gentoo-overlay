@@ -16,7 +16,8 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE=""
 
-DEPEND="|| ( dev-lang/python:3.6[xml] )"
+DEPEND="dev-lang/python[xml]
+		!media-gfx/ipe-tools"
 RDEPEND="${DEPEND}"
 
 BASEDIR="${WORKDIR}/${P}/${PN}"

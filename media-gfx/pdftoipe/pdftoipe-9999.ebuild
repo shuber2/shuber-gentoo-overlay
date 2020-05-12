@@ -16,7 +16,8 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE=""
 
-DEPEND="app-text/poppler"
+DEPEND="app-text/poppler
+		!media-gfx/ipe-tools"
 RDEPEND="${DEPEND}"
 
 BASEDIR="${WORKDIR}/${P}/${PN}"
