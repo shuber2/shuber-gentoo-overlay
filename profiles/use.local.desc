@@ -1,1 +1,5 @@
 mail-mta/smailq:mta - Install sendmail and mailq wrapper scripts
+media-gfx/ipe-tools:figtoipe - Install figtoipe tool
+media-gfx/ipe-tools:ipe5toxml - Install ipe5toxml tool
+media-gfx/ipe-tools:pdftoipe - Install pdftoipe tool
+media-gfx/ipe-tools:svgtoipe - Install svgtoipe tool
