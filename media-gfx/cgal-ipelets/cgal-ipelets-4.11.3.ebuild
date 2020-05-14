@@ -1,11 +1,11 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=5
+EAPI=7
 
 CMAKE_BUILD_TYPE=Release
 
-inherit base multilib cmake-utils
+inherit multilib cmake-utils
 
 MY_P=CGAL-${PV}
 
@@ -26,8 +26,3 @@ DEPEND="
 RDEPEND="${DEPEND}"
 
 S="${WORKDIR}/${MY_P}/demo/CGAL_ipelets"
-
-src_prepare() {
-	cmake-utils_src_prepare
-	epatch ${FILESDIR}/c++11.patch
-}
