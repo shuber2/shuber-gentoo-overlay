@@ -1,7 +1,7 @@
+# Copyright 1999-2020 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
-# $Header: $
 
-EAPI=4
+EAPI=7
 inherit eutils toolchain-funcs
 
 DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
@@ -52,9 +52,10 @@ src_prepare() {
 	sed -i -e 's/install -s/install/' common.mak || die
 
 	if use highprec; then
-		einfo "Adding patch for higher output precision"
-		epatch "${FILESDIR}"/${PN}-outputprecision.patch
+		eapply "${FILESDIR}"/${PN}-outputprecision.patch
 	fi
+
+	eapply_user
 }
 
 pkg_setup() {

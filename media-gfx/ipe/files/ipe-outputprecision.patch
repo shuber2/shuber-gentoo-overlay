@@ -1,7 +1,7 @@
-diff --git a/src/ipelib/ipebase.cpp b/src/ipelib/ipebase.cpp
+diff --git a/ipelib/ipebase.cpp b/ipelib/ipebase.cpp
 index 63de035..19226ad 100644
---- a/src/ipelib/ipebase.cpp
-+++ b/src/ipelib/ipebase.cpp
+--- a/ipelib/ipebase.cpp
++++ b/ipelib/ipebase.cpp
 @@ -557,55 +557,50 @@ Stream &Stream::operator<<(int i)
  //! Output double.
  Stream &Stream::operator<<(double d)
