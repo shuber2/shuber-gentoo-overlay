@@ -15,7 +15,7 @@ SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE="highprec"
 
-RDEPEND="app-text/texlive-core
+	RDEPEND="<app-text/texlive-2020
 	>=dev-lang/lua-5.3
 	media-libs/freetype:2
 	x11-libs/cairo
