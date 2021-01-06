@@ -8,8 +8,8 @@ inherit cmake-utils
 
 DESCRIPTION="A simple tool to set axis and button maps of joysticks"
 HOMEPAGE="http://www.sthu.org/code/joydevmap.html"
-SRC_URI="http://git.sthu.org/?p=joydevmap.git;a=snapshot;h=v1.0.1;sf=tgz
-	-> ${P}.tar.gz"
+SRC_URI="http://git.sthu.org/?p=${PN}.git;a=snapshot;h=refs/tags/v${PV};sf=tgz -> ${P}.tar.gz"
+S="${WORKDIR}/${PN}-v${PV}"
 
 LICENSE="LGPL-3"
 SLOT="0"
@@ -19,5 +19,4 @@ IUSE=""
 
 DEPEND=""
 RDEPEND="${DEPEND}"
-S="${WORKDIR}/${PN}-v1.0.1-0fa6015"
 
