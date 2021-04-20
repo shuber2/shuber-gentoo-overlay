@@ -19,11 +19,17 @@ IUSE="highprec"
 
 REQUIRED_USE="${LUA_REQUIRED_USE}"
 
-RDEPEND="app-text/texlive-core
+RDEPEND="
+	app-text/texlive-core
 	media-libs/freetype:2
 	x11-libs/cairo
 	dev-qt/qtcore:5
-	dev-qt/qtwidgets:5"
+	dev-qt/qtwidgets:5
+	sci-libs/gsl
+	media-libs/libjpeg-turbo
+	media-libs/libpng
+	sys-libs/zlib
+	"
 DEPEND="${RDEPEND}
 	${LUA_DEPS}"
 
