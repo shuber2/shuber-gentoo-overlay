@@ -4,7 +4,7 @@
 EAPI=7
 
 COMMIT="master"
-PYTHON_COMPAT=( python3_{6,7,8} )
+PYTHON_COMPAT=( python3_{6..9} )
 
 inherit autotools python-r1
 
