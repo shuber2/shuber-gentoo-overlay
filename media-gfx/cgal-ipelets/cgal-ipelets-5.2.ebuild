@@ -20,7 +20,7 @@ IUSE=""
 
 DEPEND="
 	media-gfx/ipe
-	=sci-mathematics/cgal-${PV}
+	~sci-mathematics/cgal-${PV}
 	"
 RDEPEND="${DEPEND}"
 
