@@ -3,7 +3,7 @@
 
 EAPI=6
 
-PYTHON_COMPAT=( python3_{6..9} )
+PYTHON_COMPAT=( python3_{8..10} )
 inherit git-r3 python-single-r1
 
 DESCRIPTION="Converts SVG files to Ipe xml files"
