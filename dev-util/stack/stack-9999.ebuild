@@ -2,7 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=5
+EAPI=7
 
 DESCRIPTION="STACK is a static checker that detects unstable code in C/C++ programs"
 HOMEPAGE="http://css.csail.mit.edu/stack/"
