@@ -38,10 +38,10 @@ src_configure() {
 		-DBUILD_VERILOG=$(usex verilog)
 	)
 
-	cmake-utils_src_configure ${mycmakeargs}
+	cmake_src_configure ${mycmakeargs}
 }
 
 src_compile() {
-	cmake-utils_src_compile
-	cmake-utils_src_make doc
+	cmake_build
+	cmake_build doc
 }
