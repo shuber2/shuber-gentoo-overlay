@@ -5,7 +5,7 @@ EAPI=7
 
 CMAKE_BUILD_TYPE=Release
 
-inherit multilib cmake-utils
+inherit multilib cmake
 
 MY_P=CGAL-${PV}
 

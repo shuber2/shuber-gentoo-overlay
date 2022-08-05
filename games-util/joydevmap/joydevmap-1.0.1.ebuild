@@ -4,7 +4,7 @@
 
 EAPI=7
 
-inherit cmake-utils
+inherit cmake
 
 DESCRIPTION="A simple tool to set axis and button maps of joysticks"
 HOMEPAGE="http://www.sthu.org/code/joydevmap.html"

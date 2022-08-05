@@ -2,7 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=7
-inherit cmake-utils git-r3
+inherit cmake git-r3
 
 EGIT_REPO_URI="https://git.savannah.gnu.org/git/simulavr.git"
 EGIT_COMMIT="release-${PV}"

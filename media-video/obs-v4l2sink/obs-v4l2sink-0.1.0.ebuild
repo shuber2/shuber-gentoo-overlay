@@ -3,7 +3,7 @@
 
 EAPI=7
 
-inherit eutils cmake-utils
+inherit eutils cmake
 
 case ${PV} in
 9999)
@@ -42,5 +42,5 @@ src_configure() {
 	local mycmakeargs=(
 		-DLIBOBS_INCLUDE_DIR="${WORKDIR}/obs-studio-25.0.0-rc6/libobs"
 	)
-	cmake-utils_src_configure 
+	cmake-utils_src_configure
 }
