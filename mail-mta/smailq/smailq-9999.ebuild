@@ -14,7 +14,7 @@ if [ "${PV}" == "9999" ]; then
 	inherit git-r3
 	EGIT_REPO_URI="https://git.sthu.org/repos/smailq.git"
 else
-	SRC_URI="http://git.sthu.org/?p=${PN}.git;a=snapshot;h=refs/tags/${PV};sf=tgz -> ${P}.tar.gz"
+	SRC_URI="http://git.sthu.org/?p=${PN}.git;a=snapshot;h=refs/tags/v${PV};sf=tgz -> ${P}.tar.gz"
 	KEYWORDS="~x86 ~amd64"
 	S="${WORKDIR}/${PN}-v${PV}"
 fi
