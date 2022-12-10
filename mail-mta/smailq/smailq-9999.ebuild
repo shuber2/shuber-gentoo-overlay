@@ -27,23 +27,21 @@ DEPEND="
 	!mail-mta/esmtp
 	!mail-mta/exim
 	!mail-mta/mini-qmail
-	!mail-mta/msmtp[mta]
-	!mail-mta/nbsmtp
+	!mail-mta/msmtp[mta(+)]
 	!mail-mta/netqmail
 	!mail-mta/nullmailer
+	!mail-mta/opensmtpd[mta(+)]
 	!mail-mta/postfix
 	!mail-mta/qmail-ldap
 	!mail-mta/sendmail
-	!mail-mta/opensmtpd
-	!<mail-mta/ssmtp-2.64-r2
-	!>=mail-mta/ssmtp-2.64-r2[mta]
+	!mail-mta/ssmtp[mta(+)]
 	"
 RDEPEND="${DEPEND}"
 
 
 src_install() {
 	if quse mta; then
-		dosbin sendmail
+		dobin sendmail
 		dobin mailq
 	fi
 	dobin smailq
