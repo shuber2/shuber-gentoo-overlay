@@ -8,7 +8,7 @@ inherit lua-single eutils toolchain-funcs
 
 DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
 HOMEPAGE="http://ipe.otfried.org"
-SRC_URI="https://dl.bintray.com/otfried/generic/ipe/${PV%.*}/${P}-src.tar.gz"
+SRC_URI="https://github.com/otfried/ipe/releases/download/v${PV}/${PN}-${PV}-src.tar.gz"
 
 RESTRICT="mirror"
 
@@ -20,15 +20,17 @@ IUSE="highprec"
 REQUIRED_USE="${LUA_REQUIRED_USE}"
 
 RDEPEND="
+	app-text/qtspell
 	app-text/texlive-core
-	media-libs/freetype:2
-	x11-libs/cairo
 	dev-qt/qtcore:5
 	dev-qt/qtwidgets:5
-	sci-libs/gsl
+	media-libs/freetype:2
 	media-libs/libjpeg-turbo
 	media-libs/libpng
+	media-libs/libspiro
+	sci-libs/gsl
 	sys-libs/zlib
+	x11-libs/cairo
 	"
 DEPEND="${RDEPEND}
 	${LUA_DEPS}"
