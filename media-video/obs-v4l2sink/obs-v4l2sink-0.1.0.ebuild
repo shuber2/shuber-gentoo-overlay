@@ -3,7 +3,7 @@
 
 EAPI=7
 
-inherit eutils cmake
+inherit cmake
 
 case ${PV} in
 9999)

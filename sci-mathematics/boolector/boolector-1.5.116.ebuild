@@ -3,7 +3,6 @@
 # $Header: $
 
 EAPI=7
-inherit eutils
 
 DESCRIPTION="Boolector is an SMT solver for bit-vectors and arrays"
 HOMEPAGE="http://fmv.jku.at/boolector/"

@@ -2,7 +2,6 @@
 # $Header: $
 
 EAPI=7
-inherit eutils
 
 DESCRIPTION="Perl-compatible regular expression support for the SQLite"
 HOMEPAGE="http://git.altlinux.org/people/at/packages/?p=sqlite3-pcre.git"

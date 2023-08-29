@@ -3,7 +3,7 @@
 # $Id$
 
 EAPI=6
-inherit eutils qmake-utils
+inherit qmake-utils
 
 DESCRIPTION="A tool o download sessions from the Polar M400/V800 watch"
 HOMEPAGE="https://github.com/profanum429/v800_downloader"
