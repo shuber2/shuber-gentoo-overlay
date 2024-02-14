@@ -16,7 +16,7 @@ KEYWORDS="~amd64 ~x86"
 IUSE="+annotate +svgtoipe +figtoipe +ipe5toxml +pdftoipe"
 
 DEPEND="annotate? ( ${PYTHON_DEPS} dev-python/pypdf )
-		svgtoipe? ( !media-gfx/svgtoipe ${PYTHON_DEPS} dev-lang/python[xml] )
+		svgtoipe? ( !media-gfx/svgtoipe ${PYTHON_DEPS} )
 		figtoipe? ( !media-gfx/figtoipe sys-libs/zlib )
 		ipe5toxml? ( !media-gfx/ipe5toxml )
 		pdftoipe? ( !media-gfx/pdftoipe app-text/poppler )"
