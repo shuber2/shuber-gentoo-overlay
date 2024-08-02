@@ -12,16 +12,18 @@ GITHUBUSER="aklomp"
 if [[ ${PV} == *9999 ]]; then
 	EGIT_REPO_URI="https://github.com/${GITHUBUSER}/${PN}.git"
 	inherit git-r3
-elif [[ ${PV} == *_p* ]]; then
-	SRC_URI="https://github.com/${GITHUBUSER}/${PN}/archive/${COMMIT_ID}.tar.gz -> ${P}.tar.gz"
-	S="${WORKDIR}/${PN}-${COMMIT_ID}"
 else
-	SRC_URI="https://github.com/${GITHUBUSER}/${PN}/archive/v${PV}.tar.gz -> ${P}.tar.gz"
+	KEYWORDS="~amd64 ~arm ~arm64 ~x86"
+	if [[ ${PV} == *_p* ]]; then
+		SRC_URI="https://github.com/${GITHUBUSER}/${PN}/archive/${COMMIT_ID}.tar.gz -> ${P}.tar.gz"
+		S="${WORKDIR}/${PN}-${COMMIT_ID}"
+	else
+		SRC_URI="https://github.com/${GITHUBUSER}/${PN}/archive/v${PV}.tar.gz -> ${P}.tar.gz"
+	fi
 fi
 
 LICENSE="BSD"
 SLOT="0"
-KEYWORDS="amd64 x86"
 IUSE=""
 
 RDEPEND="
