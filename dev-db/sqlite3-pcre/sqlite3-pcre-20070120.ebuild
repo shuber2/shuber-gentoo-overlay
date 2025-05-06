@@ -17,5 +17,5 @@ DEPEND="${RDEPEND}"
 S="${WORKDIR}/${PN}"
 
 src_prepare() {
-	cp "${FILESDIR}/Makefile" "${S}/"
+	cp "${FILESDIR}/Makefile" "${S}/" || die "eapply_user"
 }
