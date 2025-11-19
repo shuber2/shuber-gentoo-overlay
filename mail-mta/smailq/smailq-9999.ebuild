@@ -1,7 +1,7 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=7
+EAPI=8
 
 DESCRIPTION="A simple mail queue"
 HOMEPAGE="http://www.sthu.org/code/smailq.html"

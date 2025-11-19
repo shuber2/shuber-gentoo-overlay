@@ -1,7 +1,7 @@
 # Copyright 2021 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-EAPI=7
+EAPI=8
 
 COMMIT="34111d8e73b36410642252290324eed9001c7071"
 DESCRIPTION="A wrapper around git and latexdiff"

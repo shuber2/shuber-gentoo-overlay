@@ -2,7 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 # $Header: $
 
-EAPI=7
+EAPI=8
 
 DESCRIPTION="Boolector is an SMT solver for bit-vectors and arrays"
 HOMEPAGE="http://fmv.jku.at/boolector/"
