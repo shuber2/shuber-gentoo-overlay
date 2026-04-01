@@ -11,9 +11,15 @@ EAPI=8
 LUA_COMPAT=(lua5-4 luajit)
 inherit meson desktop lua-single
 
+# If version ends with 9999, we want to pull from git, otherwise we pull from tarball
 if [[ ${PV} == *9999* ]]; then
 	inherit git-r3
 	EGIT_REPO_URI="https://github.com/trip-zip/${PN}.git"
+
+	# If version contains "2.0" then we fetch from branch feat/2.0-foundation
+    if [[ ${PV} == 2.0.* ]]; then
+		EGIT_BRANCH="feat/2.0-foundation"
+	fi
 else
 	KEYWORDS="~amd64 ~arm ~ppc ~ppc64 ~riscv ~x86"
 	if [[ ${PV} == *_p* ]]; then
@@ -73,7 +79,7 @@ pkg_postinst() {
 	einfo "  somewm --check ~/.config/awesome/rc.lua"
 	einfo ""
 	einfo "Launching somewm from a TTY:"
-	einfo "  dbus-run-session somewm"
+	einfo "  somewm-session"
 	einfo ""
 	einfo "Further details at: https://somewm.org/#getting-started"
 }
