@@ -28,7 +28,8 @@ else
 		S="${WORKDIR}/${PN}-${HASH_COMMIT}"
 	else
 		# https://github.com/trip-zip/somewm/archive/refs/tags/0.5.0.tar.gz
-		SRC_URI="https://github.com/trip-zip/${PN}/archive/refs/tags/${PV}.tar.gz -> ${P}.tar.gz"
+		# https://github.com/trip-zip/somewm/archive/refs/tags/v1.4.0.tar.gz
+		SRC_URI="https://github.com/trip-zip/${PN}/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 	fi
 fi
 
