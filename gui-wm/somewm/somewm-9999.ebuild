@@ -17,8 +17,12 @@ if [[ ${PV} == *9999* ]]; then
 	EGIT_REPO_URI="https://github.com/trip-zip/${PN}.git"
 
 	# If version contains "2.0" then we fetch from branch feat/2.0-foundation
-    if [[ ${PV} == 2.0.* ]]; then
-		EGIT_BRANCH="feat/2.0-foundation"
+	#    if [[ ${PV} == 2.0.* ]]; then
+	# 	EGIT_BRANCH="feat/2.0-foundation"
+	# 	# If version contains "2.0" then we fetch from branch feat/2.0-foundation
+	# fi
+    if [[ ${PV} == 1.4.* ]]; then
+		EGIT_BRANCH="release/1.4"
 	fi
 else
 	KEYWORDS="~amd64 ~arm ~ppc ~ppc64 ~riscv ~x86"
