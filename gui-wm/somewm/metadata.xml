@@ -7,10 +7,10 @@
   </maintainer>
   <longdescription>
     SomeWM is a Lua-scriptable Wayland compositor and designed as a modern,
-    compatible alternative to AwesomeWM. It is compatible to AwesomeWM's Lua API
-    such that existing configs, widgets and themes carry over. While 1.4 version
-    give 100% AwesomeWM 4.4 compatibility, later versions will add new features
-    and may break compatibility.
+    compatible alternative to AwesomeWM. It is compatible with AwesomeWM's Lua
+    API such that existing configs, widgets and themes carry over. While the 1.4
+    version give 100% AwesomeWM 4.4 compatibility, later versions will add new
+    features and may break compatibility.
   </longdescription>
   <upstream>
     <remote-id type="github">trip-zip/somewm</remote-id>

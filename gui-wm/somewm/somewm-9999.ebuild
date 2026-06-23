@@ -19,7 +19,7 @@ else
 	SRC_URI="https://github.com/trip-zip/${PN}/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 fi
 
-DESCRIPTION="An awesome-compatible dynamic floating and tiling Wayland compositor"
+DESCRIPTION="An AwesomeWM-compatible dynamic floating and tiling Wayland compositor"
 HOMEPAGE="https://somewm.org https://github.com/trip-zip/somewm"
 
 LICENSE="GPL-3"
@@ -27,8 +27,8 @@ SLOT="0"
 
 REQUIRED_USE="${LUA_REQUIRED_USE}"
 
-DEPEND="${LUA_DEPS}"
 RDEPEND="
+	${LUA_DEPS}
 	$(lua_gen_cond_dep 'dev-lua/lgi[${LUA_USEDEP}]')
 	dev-libs/glib:2
 	dev-libs/libffi
@@ -44,6 +44,9 @@ RDEPEND="
 	x11-libs/libxkbcommon
 	x11-libs/pango
 	x11-libs/xcb-util-wm
+"
+DEPEND="
+	${RDEPEND}
 "
 BDEPEND="
 	${LUA_DEPS}
