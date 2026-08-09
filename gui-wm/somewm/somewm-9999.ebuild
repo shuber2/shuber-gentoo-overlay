@@ -3,7 +3,7 @@
 
 EAPI=8
 
-LUA_COMPAT=( lua5-4 luajit )
+LUA_COMPAT=( lua5-{4..5} luajit )
 
 inherit meson lua-single
 
@@ -35,7 +35,10 @@ RDEPEND="
 	dev-libs/libinput
 	dev-libs/wayland
 	dev-libs/wayland-protocols
-	gui-libs/wlroots:0.19
+	|| (
+		gui-libs/wlroots:0.19
+		gui-libs/wlroots:0.20
+	)
 	sys-apps/dbus
 	x11-base/xwayland
 	x11-libs/cairo[X]
