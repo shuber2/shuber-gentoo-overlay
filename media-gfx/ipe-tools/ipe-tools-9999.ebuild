@@ -3,7 +3,7 @@
 
 EAPI=8
 
-PYTHON_COMPAT=( python3_{8..13} )
+PYTHON_COMPAT=( python3_{12..14} )
 inherit python-single-r1
 
 DESCRIPTION="Tools to use with the Ipe drawing editor."
