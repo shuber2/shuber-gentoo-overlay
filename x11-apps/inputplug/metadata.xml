@@ -5,7 +5,7 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
-	<longdescription lang="en">
-		A daemon monitoring XInput events
-	</longdescription>
+	<upstream>
+		<remote-id type="github">andrewshadura/inputplug</remote-id>
+	</upstream>
 </pkgmetadata>
