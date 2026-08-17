@@ -22,17 +22,14 @@ fi
 DEPEND="
 	>=dev-lang/python-3.2
 	app-text/docbook2X
-	!net-mail/mailwrapper
 	!mail-mta/courier
 	!mail-mta/esmtp
 	!mail-mta/exim
-	!mail-mta/mini-qmail
 	!mail-mta/msmtp[mta(+)]
 	!mail-mta/netqmail
 	!mail-mta/nullmailer
 	!mail-mta/opensmtpd[mta(+)]
 	!mail-mta/postfix
-	!mail-mta/qmail-ldap
 	!mail-mta/sendmail
 	!mail-mta/ssmtp[mta(+)]
 	"
