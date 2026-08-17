@@ -11,18 +11,18 @@ HOMEPAGE="https://github.com/otfried/ipe-tools"
 GITHUBUSER="otfried"
 
 if [[ ${PV} == *9999 ]]; then
-	KEYWORDS="~amd64 ~x86"
 	EGIT_REPO_URI="https://github.com/${GITHUBUSER}/${PN}.git"
 	inherit git-r3
 else
-	KEYWORDS="~amd64 ~x86"
 	SRC_URI="https://github.com/${GITHUBUSER}/${PN}/archive/v${PV}.tar.gz"
 fi
 
-
 LICENSE="GPL-3"
 SLOT="0"
+KEYWORDS="~amd64 ~x86"
 IUSE="+annotate +svgtoipe +figtoipe +ipe5toxml +pdftoipe"
+REQUIRED_USE="annotate? ( ${PYTHON_REQUIRED_USE} )
+		svgtoipe? ( ${PYTHON_REQUIRED_USE} )"
 
 DEPEND="annotate? ( ${PYTHON_DEPS} dev-python/pypdf )
 		svgtoipe? ( !media-gfx/svgtoipe ${PYTHON_DEPS} )
@@ -60,6 +60,6 @@ src_install() {
 
 	# Fixing python tools
 	if use annotate || use svgtoipe; then
-		python_fix_shebang ${ED}/usr/bin
+		python_fix_shebang "${ED}"/usr/bin
 	fi
 }
