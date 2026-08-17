@@ -15,7 +15,7 @@ else
 	SRC_URI="
 		https://github.com/fontforge/${PN}/archive/refs/tags/${MY_PV}.tar.gz -> ${P}.tar.gz
 	"
-	RESTRICT="primaryuri"
+	RESTRICT="mirror"
 	KEYWORDS="~amd64 ~x86"
 fi
 inherit autotools
@@ -25,10 +25,6 @@ HOMEPAGE="https://github.com/fontforge/libspiro"
 
 LICENSE="GPL-3+"
 SLOT="0"
-IUSE=""
-
-DEPEND=""
-RDEPEND="${DEPEND}"
 
 src_prepare() {
 	default
