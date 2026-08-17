@@ -5,4 +5,14 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
+	<use>
+		<flag name="annotate">Install the annotate.py PDF annotation tool</flag>
+		<flag name="figtoipe">Install figtoipe, a converter from XFig to Ipe format</flag>
+		<flag name="ipe5toxml">Install ipe5toxml, a converter from Ipe 5 to XML format</flag>
+		<flag name="pdftoipe">Install pdftoipe, a converter from PDF to Ipe format</flag>
+		<flag name="svgtoipe">Install svgtoipe, a converter from SVG to Ipe format</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">otfried/ipe-tools</remote-id>
+	</upstream>
 </pkgmetadata>

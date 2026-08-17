@@ -6,7 +6,7 @@ EAPI=8
 PYTHON_COMPAT=( python3_{8..14} )
 inherit python-single-r1
 
-DESCRIPTION="Tools to use with the Ipe drawing editor."
+DESCRIPTION="Tools to use with the Ipe drawing editor"
 HOMEPAGE="https://github.com/otfried/ipe-tools"
 SRC_URI="https://github.com/otfried/ipe-tools/archive/v${PV}.tar.gz"
 
@@ -23,7 +23,6 @@ DEPEND="annotate? ( ${PYTHON_DEPS} dev-python/pypdf )
 		ipe5toxml? ( !media-gfx/ipe5toxml )
 		pdftoipe? ( !media-gfx/pdftoipe app-text/poppler )"
 RDEPEND="${DEPEND}"
-BDEPEND=""
 
 src_compile() {
 	# Tools with makefile
