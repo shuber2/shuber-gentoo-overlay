@@ -30,7 +30,7 @@ RDEPEND="
 	media-libs/libpng
 	media-libs/libspiro
 	sci-libs/gsl
-	sys-libs/zlib
+	virtual/zlib
 	x11-libs/cairo
 	"
 DEPEND="${RDEPEND}

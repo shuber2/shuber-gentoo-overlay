@@ -18,10 +18,9 @@ REQUIRED_USE="annotate? ( ${PYTHON_REQUIRED_USE} )
 		svgtoipe? ( ${PYTHON_REQUIRED_USE} )"
 
 DEPEND="annotate? ( ${PYTHON_DEPS} dev-python/pypdf )
-		svgtoipe? ( !media-gfx/svgtoipe ${PYTHON_DEPS} )
-		figtoipe? ( !media-gfx/figtoipe sys-libs/zlib )
-		ipe5toxml? ( !media-gfx/ipe5toxml )
-		pdftoipe? ( !media-gfx/pdftoipe app-text/poppler )"
+		svgtoipe? ( ${PYTHON_DEPS} )
+		figtoipe? ( virtual/zlib )
+		pdftoipe? ( app-text/poppler )"
 RDEPEND="${DEPEND}"
 
 src_compile() {
