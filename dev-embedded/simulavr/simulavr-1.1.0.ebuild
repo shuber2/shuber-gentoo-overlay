@@ -9,8 +9,6 @@ EGIT_COMMIT="release-${PV}"
 
 DESCRIPTION="A simulator for the Atmel AVR family of microcontrollers"
 HOMEPAGE="https://www.nongnu.org/simulavr/"
-MYPNV="${PN}-${EGIT_COMMIT}"
-SRC_URI="https://git.savannah.nongnu.org/cgit/${PN}.git/snapshot/${MYPNV}.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"
