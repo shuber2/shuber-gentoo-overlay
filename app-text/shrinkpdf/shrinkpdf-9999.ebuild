@@ -24,13 +24,11 @@ fi
 
 LICENSE="BSD"
 SLOT="0"
-IUSE=""
 
 RDEPEND="
 	app-text/ghostscript-gpl
 "
 DEPEND="${RDEPEND}"
-BDEPEND=""
 
 src_prepare() {
 	default
