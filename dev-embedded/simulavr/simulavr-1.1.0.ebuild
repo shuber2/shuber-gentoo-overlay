@@ -27,6 +27,7 @@ RDEPEND="${DEPEND}"
 PATCHES=(
 	"${FILESDIR}/fix-git-version.patch"
 	"${FILESDIR}/fix-installpath.patch"
+	"${FILESDIR}/fix-gcc15-cstdint.patch"
 )
 
 src_configure() {
