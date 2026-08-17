@@ -5,8 +5,8 @@ EAPI=8
 
 #COMMIT_ID=""
 
-DESCRIPTION="Presenter console with multi-monitor support for PDF files"
-HOMEPAGE="https://pdfpc.github.io https://github.com/pdfpc/pdfpc"
+DESCRIPTION="Shrink PDF files with Ghostscript"
+HOMEPAGE="https://github.com/aklomp/shrinkpdf"
 GITHUBUSER="aklomp"
 
 if [[ ${PV} == *9999 ]]; then
