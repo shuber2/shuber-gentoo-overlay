@@ -15,4 +15,3 @@ DEPEND="
 	dev-tex/latexdiff
 	dev-vcs/git"
 RDEPEND="${DEPEND}"
-BDEPEND=""

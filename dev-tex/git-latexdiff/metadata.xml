@@ -5,4 +5,7 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
+	<upstream>
+		<remote-id type="gitlab">git-latexdiff/git-latexdiff</remote-id>
+	</upstream>
 </pkgmetadata>
