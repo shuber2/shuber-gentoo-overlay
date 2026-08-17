@@ -20,12 +20,11 @@ SLOT="0"
 KEYWORDS="~amd64 ~arm64"
 
 DEPEND="
-    dev-libs/wayland
-    dev-libs/wayland-protocols
-    media-video/pipewire
+	dev-libs/wayland
+	dev-libs/wayland-protocols
+	media-video/pipewire
 "
 RDEPEND="${DEPEND}"
-BDEPEND=""
 
 src_unpack() {
 	if [[ ${PV} == 9999 ]]; then
@@ -36,6 +35,6 @@ src_unpack() {
 }
 
 src_install() {
-    cargo_src_install
-    systemd_douserunit wayland-pipewire-idle-inhibit.service
+	cargo_src_install
+	systemd_douserunit wayland-pipewire-idle-inhibit.service
 }
