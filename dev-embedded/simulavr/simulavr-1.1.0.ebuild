@@ -14,10 +14,9 @@ SRC_URI="https://git.savannah.nongnu.org/cgit/${PN}.git/snapshot/${MYPNV}.tar.gz
 
 LICENSE="GPL-2"
 SLOT="0"
-KEYWORDS="~x86 ~amd64"
+KEYWORDS="~amd64 ~x86"
 
 IUSE="verilog"
-RDEPEND=""
 DEPEND="sys-apps/sed
 		cross-avr/gcc
 		>=dev-lang/swig-2.0.0
@@ -26,10 +25,11 @@ DEPEND="sys-apps/sed
 		sys-libs/ncurses
 		verilog? ( dev-tcltk/itcl sci-electronics/iverilog )"
 RDEPEND="${DEPEND}"
-BDEPEND=""
 
-PATCHES="${FILESDIR}/fix-git-version.patch
-		${FILESDIR}/fix-installpath.patch"
+PATCHES=(
+	"${FILESDIR}/fix-git-version.patch"
+	"${FILESDIR}/fix-installpath.patch"
+)
 
 src_configure() {
 	local mycmakeargs=(
