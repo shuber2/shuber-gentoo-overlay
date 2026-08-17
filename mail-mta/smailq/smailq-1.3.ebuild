@@ -15,7 +15,7 @@ if [ "${PV}" == "9999" ]; then
 	EGIT_REPO_URI="https://git.sthu.org/repos/smailq.git"
 else
 	SRC_URI="http://git.sthu.org/?p=${PN}.git;a=snapshot;h=refs/tags/v${PV};sf=tgz -> ${P}.tar.gz"
-	KEYWORDS="~x86 ~amd64"
+	KEYWORDS="~amd64 ~x86"
 	S="${WORKDIR}/${PN}-v${PV}"
 fi
 
@@ -37,7 +37,6 @@ DEPEND="
 	!mail-mta/ssmtp[mta(+)]
 	"
 RDEPEND="${DEPEND}"
-
 
 src_install() {
 	if quse mta; then

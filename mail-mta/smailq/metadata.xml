@@ -5,4 +5,7 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
+	<use>
+		<flag name="mta">Install the sendmail/mailq wrapper binaries, making this package usable as a virtual/mta provider</flag>
+	</use>
 </pkgmetadata>
