@@ -5,4 +5,8 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
+	<use>
+		<flag name="extensions">Build the CORE extensions library (corex)</flag>
+		<flag name="shared">Also build a shared library, in addition to the static one</flag>
+	</use>
 </pkgmetadata>

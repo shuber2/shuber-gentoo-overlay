@@ -23,11 +23,13 @@ case ${PV} in
 		;;
 esac
 
+S="${WORKDIR}/${P}.1"
+
 LICENSE="QPL-1.0"
 SLOT="0"
-KEYWORDS="~x86 ~amd64"
-RESTRICT="mirror"
+KEYWORDS="~amd64 ~x86"
 IUSE="debug doc extensions shared"
+RESTRICT="mirror"
 
 DEPEND="
 	dev-libs/gmp
@@ -38,8 +40,6 @@ DEPEND="
 	)
 	"
 RDEPEND="${DEPEND}"
-S="${WORKDIR}/${P}.1"
-
 
 src_compile() {
 	export PLATFORM="gnu"
@@ -70,9 +70,7 @@ src_compile() {
 	fi
 }
 
-
 src_install() {
-
 	dolib.a lib/libcore*.a
 	if use shared; then
 		dolib.so lib/libcore*.so
@@ -81,9 +79,7 @@ src_install() {
 	dodoc README
 	dodoc FAQs
 
-
 	if use doc; then
-
 		dodoc doc/stackOverflow.txt
 		dodoc doc/bigNumFormat.txt
 		dodoc doc/eclipse.txt
@@ -103,7 +99,3 @@ src_install() {
 	cd inc
 	doins -r CORE
 }
-
-
-
-
