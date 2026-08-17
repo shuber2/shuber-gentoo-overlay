@@ -3,7 +3,7 @@
 
 EAPI=8
 
-PYTHON_COMPAT=( python3_{8..13} )
+PYTHON_COMPAT=( python3_{8..14} )
 inherit python-single-r1
 
 DESCRIPTION="Tools to use with the Ipe drawing editor."
@@ -14,6 +14,8 @@ LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE="+annotate +svgtoipe +figtoipe +ipe5toxml +pdftoipe"
+REQUIRED_USE="annotate? ( ${PYTHON_REQUIRED_USE} )
+		svgtoipe? ( ${PYTHON_REQUIRED_USE} )"
 
 DEPEND="annotate? ( ${PYTHON_DEPS} dev-python/pypdf )
 		svgtoipe? ( !media-gfx/svgtoipe ${PYTHON_DEPS} )
@@ -25,7 +27,7 @@ BDEPEND=""
 
 src_compile() {
 	# Tools with makefile
-	for tool in figtoipe ipe5toxml; do
+	for tool in figtoipe ipe5toxml pdftoipe; do
 		if use ${tool}; then
 			cd ${tool}
 			emake
@@ -42,7 +44,7 @@ src_compile() {
 src_install() {
 	exeinto /usr/bin/
 
-	for tool in svgtoipe figtoipe ipe5toxml; do
+	for tool in svgtoipe figtoipe ipe5toxml pdftoipe; do
 		use ${tool} && doexe ${tool}/${tool}
 		use ${tool} && doman ${tool}/${tool}.1
 	done
@@ -51,6 +53,6 @@ src_install() {
 
 	# Fixing python tools
 	if use annotate || use svgtoipe; then
-		python_fix_shebang ${ED}/usr/bin
+		python_fix_shebang "${ED}"/usr/bin
 	fi
 }
