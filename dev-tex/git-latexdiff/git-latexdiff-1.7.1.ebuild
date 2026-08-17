@@ -5,7 +5,7 @@ EAPI=8
 
 DESCRIPTION="A wrapper around git and latexdiff"
 HOMEPAGE="https://gitlab.com/git-latexdiff/git-latexdiff"
-SRC_URI="https://gitlab.com/git-latexdiff/git-latexdiff/-/archive/${PV}/${P}.tar.gz"
+SRC_URI="https://gitlab.com/git-latexdiff/git-latexdiff/-/archive/${PV}/${P}.tar.bz2"
 
 LICENSE="BSD"
 SLOT="0"
