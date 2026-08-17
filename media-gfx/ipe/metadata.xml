@@ -5,4 +5,10 @@
 		<email>shuber@sthu.org</email>
 		<name>Stefan Huber</name>
 	</maintainer>
+	<use>
+		<flag name="highprec">Build with high precision (128-bit) coordinates</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">otfried/ipe</remote-id>
+	</upstream>
 </pkgmetadata>

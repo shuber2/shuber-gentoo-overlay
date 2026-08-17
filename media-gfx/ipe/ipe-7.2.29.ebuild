@@ -4,18 +4,20 @@
 EAPI=8
 
 LUA_COMPAT=( lua5-3 )
-inherit lua-single toolchain-funcs
+inherit desktop lua-single toolchain-funcs
 
 DESCRIPTION="Drawing editor for creating figures in PDF or PS formats"
 HOMEPAGE="http://ipe.otfried.org"
 SRC_URI=" https://github.com/otfried/ipe/archive/refs/tags/v${PV}.tar.gz"
 
-RESTRICT="mirror"
+S="${WORKDIR}/${P}/src"
+COMMONDIR=/usr/share/ipe/common
 
 LICENSE="GPL-3"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 IUSE="highprec"
+RESTRICT="mirror"
 
 REQUIRED_USE="${LUA_REQUIRED_USE}"
 
@@ -35,9 +37,6 @@ DEPEND="${RDEPEND}
 	${LUA_DEPS}"
 
 BDEPEND="virtual/pkgconfig"
-
-S="${WORKDIR}/${P}/src"
-COMMONDIR=/usr/share/ipe/common
 
 search_urw_fonts() {
 	# colon-separated list of paths
