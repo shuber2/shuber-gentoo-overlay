@@ -23,7 +23,7 @@ case ${PV} in
 		;;
 esac
 
-LICENSE="QPL"
+LICENSE="QPL-1.0"
 SLOT="0"
 KEYWORDS="~x86 ~amd64"
 RESTRICT="mirror"
@@ -34,7 +34,7 @@ DEPEND="
 	dev-libs/mpfr
 	doc? (
 		virtual/latex-base
-		app-doc/doxygen
+		app-text/doxygen
 	)
 	"
 RDEPEND="${DEPEND}"
