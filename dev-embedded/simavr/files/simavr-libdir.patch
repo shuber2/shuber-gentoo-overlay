@@ -1,0 +1,50 @@
+--- a/simavr/Makefile	2026-06-02 20:12:32.000000000 +0200
++++ b/simavr/Makefile	2026-08-18 10:11:20.310236542 +0200
+@@ -79,16 +79,16 @@
+ 	$(INSTALL) -m644 sim/*.h $(DESTDIR)/include/simavr/
+ 	$(INSTALL) -m644 sim_core_*.h $(DESTDIR)/include/simavr/
+ 	$(INSTALL) -m644 sim/avr/*.h $(DESTDIR)/include/simavr/avr/
+-	$(MKDIR) $(DESTDIR)/lib
+-	$(INSTALL) ${OBJ}/libsimavr.a $(DESTDIR)/lib/
+-	$(MKDIR) $(DESTDIR)/lib/pkgconfig/
+-	sed -e "s|PREFIX|${PREFIX}|g" -e "s|VERSION|${SIMAVR_VERSION}|g" \
+-		simavr-avr.pc >$(DESTDIR)/lib/pkgconfig/simavr-avr.pc
+-	sed -e "s|PREFIX|${PREFIX}|g" -e "s|VERSION|${SIMAVR_VERSION}|g" \
+-		simavr.pc >$(DESTDIR)/lib/pkgconfig/simavr.pc
++	$(MKDIR) $(DESTDIR)/$(INSTALL_LIBDIR)
++	$(INSTALL) ${OBJ}/libsimavr.a $(DESTDIR)/$(INSTALL_LIBDIR)/
++	$(MKDIR) $(DESTDIR)/$(INSTALL_LIBDIR)/pkgconfig/
++	sed -e "s|PREFIX|${PREFIX}|g" -e "s|VERSION|${SIMAVR_VERSION}|g" -e "s|/lib$$|/$(INSTALL_LIBDIR)|" \
++		simavr-avr.pc >$(DESTDIR)/$(INSTALL_LIBDIR)/pkgconfig/simavr-avr.pc
++	sed -e "s|PREFIX|${PREFIX}|g" -e "s|VERSION|${SIMAVR_VERSION}|g" -e "s|/lib$$|/$(INSTALL_LIBDIR)|" \
++		simavr.pc >$(DESTDIR)/$(INSTALL_LIBDIR)/pkgconfig/simavr.pc
+ ifeq (${shell uname}, Linux)
+-	$(INSTALL) ${OBJ}/libsimavr.so.1 $(DESTDIR)/lib/
+-	ln -sf libsimavr.so.1 $(DESTDIR)/lib/libsimavr.so
++	$(INSTALL) ${OBJ}/libsimavr.so.1 $(DESTDIR)/$(INSTALL_LIBDIR)/
++	ln -sf libsimavr.so.1 $(DESTDIR)/$(INSTALL_LIBDIR)/libsimavr.so
+ endif
+ 	$(MKDIR) $(DESTDIR)/bin
+ 	$(INSTALL) ${OBJ}/${target}.elf $(DESTDIR)/bin/simavr
+--- a/Makefile.common	2026-06-02 20:12:32.000000000 +0200
++++ b/Makefile.common	2026-08-18 10:11:04.027156065 +0200
+@@ -122,6 +122,10 @@
+ LIBDIR		:= ${shell pwd}/${SIMAVR}/${OBJ}
+ LDFLAGS 	+= -L${LIBDIR} -lsimavr -lm
+ 
++# libdir under PREFIX to embed in the RELEASE=1 RPATH and to install into;
++# override to match the target multilib layout (e.g. lib64)
++INSTALL_LIBDIR	?= lib
++
+ # Are libelf and/or libdwarf installed?
+ C_LIBELF	:= ${shell pkg-config --cflags \
+ 			libelf 2>/dev/null && \
+@@ -149,7 +153,7 @@
+ ifeq ($(RELEASE),1)
+ # allow the shared library to be found in the build directory
+ # only for linking, the install time location is used at runtime
+-LFLAGS		+= -Wl,-rpath-link,${LIBDIR} -Wl,-rpath,${PREFIX}/lib
++LFLAGS		+= -Wl,-rpath-link,${LIBDIR} -Wl,-rpath,${PREFIX}/${INSTALL_LIBDIR}
+ else
+ # allow the shared library to be found in the build directory
+ LFLAGS		+= -Wl,-rpath,${LIBDIR}
